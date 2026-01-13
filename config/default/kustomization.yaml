@@ -1,6 +1,7 @@
 apiVersion: kustomize.config.k8s.io/v1beta1
 kind: Kustomization
-commonLabels:
-  app: crane-runner
+labels:
+  - pairs:
+      app: crane-runner
 resources:
   - ../clustertasks/
